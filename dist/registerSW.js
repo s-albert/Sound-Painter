@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Sound-Painter/sw.js', { scope: '/Sound-Painter/' })})}
