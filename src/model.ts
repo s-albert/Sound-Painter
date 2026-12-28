@@ -10,6 +10,8 @@ export interface Point {
   size: number
   opacity: number
   hue: number
+  saturation?: number
+  lightness?: number
   seed: number
 }
 
